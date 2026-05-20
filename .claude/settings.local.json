@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --yes)",
+      "Bash(npm --version)",
+      "Bash(export PATH=\"/opt/homebrew/bin:/usr/local/bin:$PATH\")",
+      "Bash(find /usr /opt /Users/user -name \"node\" -type f 2>/dev/null | head -5)",
+      "Read(//Users/user/.nvm/versions/**)",
+      "Read(//Users/user/.nodenv/**)",
+      "Read(//Users/user/.volta/tools/image/**)",
+      "Read(//opt/homebrew/bin/**)",
+      "Read(//Users/user/Library/pnpm/**)",
+      "Bash(command -v node)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)"
+    ]
+  }
+}
